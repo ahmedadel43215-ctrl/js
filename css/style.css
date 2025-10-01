@@ -1,0 +1,35 @@
+.ss {
+    width: 250px;
+    height: 80px;
+    background-color: blue;
+    color: white;
+
+}
+
+
+.ss:hover {
+    background-color: green;
+}
+
+h1 {
+    font-size: 80px;
+    font-weight: 700;
+    color: black;
+    line-height: normal;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+
+}
+
+p {
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 400;
+    font-size: 35px;
+    line-height: normal;
+    color: black;
+    text-align: center;
+}
+
+.qq {
+
+    line-height: 50px;
+}
